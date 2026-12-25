@@ -21,7 +21,7 @@ c.fillStyle='#030812';c.fillRect(0,0,1920,1080)
 for(let i=0;i<110;i++)glow(rnd()*1920,rnd()*1000,70+rnd()*360,'#12356513')
 for(let i=0;i<4200;i++){let x=rnd()*1920,y=rnd()*1080,r=rnd()**5;dot(x,y,.34+r*1.1,'#cde5ff'+(36+Math.floor(155*rnd())).toString(16));if(r>.96)glow(x,y,6,'#acd9ff47')}
 const sky=layer(1920,1080);sky.getContext('2d',{willReadFrequently:true}).drawImage(C,0,0);c.clearRect(0,0,1920,1080)
-let logo=new Image();logo.src='logo.png'
+let logo=new Image();logo.src='galaxy.png'
 const xy=(j,p)=>[465+j*990+p[0]*209,474+p[1]*209]
 for(let j of [0,1]){
  let [x,y]=xy(j,[0,0]);glow(x,y,285,'#174b7842')

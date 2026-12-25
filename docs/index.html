@@ -8,14 +8,19 @@ header{padding-bottom:1em}small{color:#a8bcd4}nav{display:grid;grid-template-col
 button{background:none;border:none;border-radius:7px;color:#e7f2ff;cursor:pointer;padding:.48em;text-align:left;font:inherit}button span,output{color:#8fd4ff;font-variant-numeric:tabular-nums;margin-right:.8em}
 button:hover,button:focus-visible,.now{background:#18334a;color:#ffdb52}footer{border-top:1px solid #354861;margin-top:12px;padding-top:10px}input{flex:1;accent-color:#ffdb52}footer button{color:#ffdb52}
 @media(max-width:560px){nav{display:flex;flex-direction:column}input{min-width:30px}}
-.bar{box-sizing:border-box;display:flex;align-items:center;gap:1em;height:56px;width:min(100%,calc((100dvh - 56px)*16/9));padding:0 2%;font:600 14px system-ui;color:#8fd4ff}
+.bar{box-sizing:border-box;display:flex;align-items:center;gap:1em;height:56px;width:100%;max-width:1500px;padding:0 2%;font:600 14px system-ui;color:#8fd4ff}
 .bar a{color:#a8c8e1;text-decoration:none}.bar a:hover{color:#ffdb52}
 .bar button{color:#ffdb52}.bar span{margin-right:auto;font-variant-numeric:tabular-nums}
 canvas:fullscreen{width:100%;height:100%;object-fit:contain}
 @media(max-width:650px){.bar{font-size:12px;gap:8px}.bar button{padding:4px}.bar span{font-size:0}.bar .optional{display:none}}
 @media(orientation:landscape) and (max-height:550px){canvas{width:min(100vw,177.7778dvh)}.bar{position:absolute;top:0;right:0;width:auto;background:#020509d9;height:32px;font-size:11px}.bar span,.optional{display:none}}
-</style>
+#mas{color:#ffda51;font-weight:700;white-space:nowrap}
+@media(max-width:945px){.bar .optional,.bar span{display:none}.bar{justify-content:space-between;gap:3px}}
+@media(max-width:480px){#mas strong{display:none}.bar{padding:0 4px;font-size:11px}}
+@media(orientation:landscape) and (max-height:550px){.bar{right:auto;left:0;max-width:88vw}}
+</style><link rel="icon" href="galaxy.png">
 <div class="bar">
+<a id="mas" aria-label="MAS · Starship Tower Jets" href="https://romanko.github.io/starship-tower-jets/">← MAS<strong> · Tower Jets</strong></a>
 <button id="toggle">Pause</button><button id="menu">Chapters</button><span id="timer"></span>
 <a class="optional" href="https://github.com/romanko/just-send-one/blob/main/engineering.md" target="_blank" rel="noopener">Engineering</a>
 <a href="flight.csv" download>CSV</a><a href="https://github.com/romanko/just-send-one/releases/download/v2.2/Just-Send-One-v2.2.mp4">MP4 ↓</a>
