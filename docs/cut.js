@@ -120,7 +120,7 @@ C.onpointerdown=e=>{if((e.clientY-C.getBoundingClientRect().top)/C.getBoundingCl
 C.onpointermove=e=>{if(scrub)slide(e)}
 C.onpointerup=C.onpointercancel=()=>scrub=false
 onkeydown=e=>{
- if(e.code==='Space')pause()
+ if(e.code==='Space'){if(e.target.closest('button,a'))return;e.preventDefault();pause()}
  if(e.key==='ArrowLeft'||e.key==='ArrowRight')seek(time+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?.1:1))
  if(e.code==='BracketLeft'||e.key==='PageUp')seek([...chapters].reverse().find(a=>a[0]<time-.25)?.[0]??0)
  if(e.code==='BracketRight'||e.key==='PageDown')seek(chapters.find(a=>a[0]>time+.1)?.[0]??195)
